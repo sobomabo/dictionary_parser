@@ -136,3 +136,4 @@ Thumbs.db
 # Project-specific
 *.json
 *.pdf
+parse_dictionary_pdfs.py
